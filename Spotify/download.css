@@ -1,0 +1,302 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    gap: 10px;
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+.nav-icon{
+    font-size: 30px;
+    margin-left: 80px;
+    margin-top: 12px;
+}
+.spotify-nav{
+    font-size: 21px;
+    margin-top: 17px;
+    font-weight: 600;
+    font-family: sans-serif;
+    color: white;
+}
+.menu1{
+    position: relative;
+    margin-left: 200px;
+    margin-top: 17px;
+    list-style: none;
+    font-family: sans-serif;
+    
+}
+.submenu1{
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    background-color: rgb(54, 53, 53);
+    width: 28vw;
+    height: 75vh;
+    text-align: start;
+    margin-top: 12px;
+    font-family: sans-serif;
+    text-align: start;
+    box-shadow: 2px 2px 2px gray;
+}
+.menu1:hover .submenu1{
+    top: 100%;
+    opacity: 1;
+    pointer-events: all;
+    list-style: none;
+    display: block;
+}
+.plans{
+    width: 10vw;
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    font-family: sans-serif;
+    margin-left: 130px;
+}
+.plans:hover{
+    color: rgb(22,78,42);
+    cursor: pointer;
+    transition: 500ms;
+}
+.plans2{
+    margin-top: 22px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    font-family: sans-serif;
+    margin-left: 20px;
+}
+.plans2:hover{
+    color: rgb(22,78,42);
+    cursor: pointer;
+    transition: 300ms;
+}
+.plans3{
+    margin-top: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+    font-family: sans-serif;
+}
+.plans3:hover{
+    color: rgb(22,78,42);
+    cursor: pointer;
+    transition: 300ms;
+}
+.nav-text{
+    color: white;
+    margin-top: 52px;
+}
+.line-nav{
+    font-size: 20px;
+    margin-top: 17px;
+    margin-left: 30px;
+}
+.h4-nav{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+.p-nav{
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: gray;
+}
+.download2{
+    text-decoration: none;
+    color: rgb(217,218,220);
+}
+.download2:hover{
+    color: rgb(22,78,42);
+    cursor: pointer;
+    transition: 300ms;
+}
+.a{
+    margin-top: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: sans-serif;
+    text-decoration: none;
+    color:rgb(217,218,220) ;
+    width: 5vw;
+}
+.a:hover{
+    color: rgb(22,78,42);
+    cursor: pointer;
+    transition: 300ms;
+}
+.img{
+    width: 100%;
+    height: 100vh;
+    background-image: url(/Pictures/dowmload\ spotify1.jpg);
+    background-repeat: no-repeat;
+    
+}
+.download{
+    font-size: 50px;
+    font-family: sans-serif;
+    font-weight: 700;
+    text-align: center;
+    color: white;
+    padding-top: 20vh;
+}
+.play{
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: 700;
+    color: white;
+    padding-top: 10px;
+    text-align: center;
+}
+.microsoft{
+    margin-left: 450px;
+    margin-top: 20px;
+}
+.U{
+    text-align: center;
+    color: white;
+    margin-left: 400px;
+}
+.a{
+    color: white;
+    text-align: center;
+    margin-left: 80px;
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.white{
+    width: 100%;
+    height: 40vh;
+    background-color: white;
+}
+.Listen{
+    font-size: 33px;
+    font-family: sans-serif;
+    font-weight: 700;
+    color: black;
+    text-align: center;
+}
+.Using{
+    font-size: 18px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: black;
+    text-align: center;  
+    padding-top: 10px;  
+}
+.apps{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.img2{
+    background-image: url(/Pictures/dowmload\ spotify2.jpg);
+    width: 100%;
+    height: 73vh;
+}
+.One{
+    font-size: 33px;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    padding-top: 50vh;
+}
+.list{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+.listed{
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+}
+footer{
+    display: flex;
+    gap: 20px;
+    background-color: black;
+    padding-top: 20vh;
+}
+.footer-icon{
+    width: 18vw;
+    height: 50vh;
+    display: flex;
+}
+.footer-icon2{
+    width: 24vw;
+    height: 50vh;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.icons-3{
+    width: 3vw;
+    height: 6vh;
+    background-color: rgb(34,35,38);
+    border-radius: 30px;
+}
+.icons-3 i{
+    font-size: 25px;
+}
+.footer-text{
+    width: 14vw;
+    height: 50vh;
+}
+.gray{
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: gray;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.green{
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: white;
+    padding-top: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.green:hover{
+    color: green;
+    transition-duration: 300ms;
+}
+.footer-2{
+    width: 100%;
+    height: 20vh;
+    background-color: black;
+    display: flex;
+    gap: 150px;
+    padding-top: 30px;
+    justify-content: center;
+}
+.text-f{
+    font-size: 12px;
+    font-weight: 400;
+    font-family: sans-serif;
+    color: gray;
+}
+.text-f:hover{
+    color: green;
+}
+.flex-2{
+    display: flex;
+    gap: 10px;
+}

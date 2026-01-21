@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+section{
+    background-color: black;
+}
+.all-div{
+    width: 28vw;
+    height: 150vh;
+    justify-content: center;
+    margin-left: 450px;
+    padding-top: 100px;
+}
+.spotify-icon i{
+    font-size: 35px;
+    justify-content: center;
+    padding-left: 150px;
+}
+.login{
+    font-size: 42px;
+    font-family: sans-serif;
+    font-weight: 900;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+}
+.username{
+    font-size: 13px;
+    font-weight: 600;
+    font-family: sans-serif;
+    color: white;
+}
+.email{
+    width: 28vw;
+    height: 8vh;
+    border: 1px solid white;
+    border-radius: 5px;
+    background: transparent;
+}
+.button{
+    width: 28vw;
+    height: 8vh;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(30,215,96);
+    color: black;
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.button2{
+    text-decoration: none;
+    color: black;
+}
+.Continue{
+    width: 28vw;
+    height: 8vh;
+    border: 1px solid white;
+    border-radius: 30px;
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+.or{
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: white;
+    margin-top: 10px;
+    text-align: center;
+}
+.Continue-icon{
+    font-size: 20px;
+    padding-top: 10px;
+    padding-left: 10px;
+    
+}
+.Continue-text{
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 700;
+    color: white;
+    padding-top: 10px;
+}
+.have{
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: grey;
+    text-align: center;
+    padding-top: 40px;
+}
+.sign-up1{
+    font-size: 15px;
+    font-weight: 700;
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+.sign-up{
+    text-decoration: none;
+    color: white;
+}
+.footer{
+    font-size: 11px;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.green:hover{
+    color: green;
+}

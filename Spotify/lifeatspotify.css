@@ -1,0 +1,1205 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+main{
+    width: 100%;
+    height: 10vh;
+    background-color: black;
+    justify-content: center;
+}
+nav{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    position: fixed;
+}
+.nav-icon i{
+    color: white;
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+.nav-text{
+    color: black;
+    font-size: 16px;
+    margin-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: 30px;
+}
+.nav-text1{
+    width: 8vw;
+    height: 7vh;
+    font-size: 14px;
+    color: white;
+    background-color: gray;
+    text-align: center;
+    padding-top: 9px;
+    border-radius: 20px;
+    margin-left: 150px;
+}
+.nav-text2{
+    width: 8vw;
+    height: 7vh;
+    font-size: 14px;
+    color: white; 
+    background-color: gray;
+    text-align: center;
+    padding-top: 9px;
+    border-radius: 20px;  
+}
+.nav-text3{
+    width: 14vw;
+    height: 7vh;
+    font-size: 14px;
+    color: white;
+    background-color: gray;
+    text-align: center;
+    padding-top: 9px;
+    border-radius: 20px;
+}
+.nav-text4{
+    width: 8vw;
+    height: 7vh;
+    font-size: 14px;
+    color: white; 
+    background-color: gray;
+    text-align: center;
+    padding-top: 9px;
+    border-radius: 20px;  
+}
+.nav-text5{
+    width: 8vw;
+    height: 7vh;
+    font-size: 14px;
+    color: white;
+    background-color: gray;
+    text-align: center;
+    padding-top: 9px;
+    border-radius: 20px;
+}
+.top-img-all{
+  width: 100%;
+  height: 135vh;
+  background-color: black;
+}
+.all-top-img{
+  display: flex;
+  overflow-x: scroll;
+  width: 100%;
+  height: 80vh;
+  background-color: black;
+}
+.all-top-img::-webkit-scrollbar{
+  display: none;
+}
+.top-img1{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img1 img{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img2{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img2 img{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img3{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img3 img{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img4{
+  width: 40vw;
+  height: 50vh;
+}
+.top-img4 img{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img5{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img5 img{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img6{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img6 img{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img7{
+  width: 40vw;
+  height: 80vh;
+}
+.top-img7 img{
+  width: 40vw;
+  height: 80vh;
+}
+.search{
+  width: 90%;
+  height: 17vh;
+  border: none;
+  border-radius: 50px;
+  background-color: white;
+  margin-left: 70px;
+  color: gray;
+  text-align: center;
+}
+.search::placeholder{
+  padding-left: 40px;
+  text-align: start;
+  font-size: 30px;
+}
+.All-Jobs{
+    width: 8vw;
+    height: 7vh;
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    text-align: center;
+    padding-top: 9px;
+    border-radius: 20px;
+    margin-left: 200px;
+    margin-top: 40px;
+}
+.all-band{
+    width: 100%;
+    height: 130vh;
+    display: flex;
+    gap: 10px;
+    background-color: black;
+} 
+.band1{
+    width: 48%;
+    height: 60%;
+    background-size: cover;
+}
+.band1 img{
+    width: 48vw;
+    height: 108vh;
+    border-radius: 30px;
+    padding-left: 10px;
+}
+.band2{
+    width: 48%;
+    height: 60%;
+    flex-direction: column;
+    gap: 10px;
+}
+.band0f-1{
+    width: 48vw;
+    height: 68vh;
+    background-color: rgb(200,125,255);
+    border-radius: 20px;
+    margin-left: 10px;
+}
+.band0f-2{
+    width: 48vw;
+    height: 18vh;
+    background-color: rgb(200,125,255);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-top: 8px;
+}
+.band0f-3{
+    width: 48vw;
+    height: 18vh;
+    background-color: rgb(200,125,255);
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-top: 8px;
+}
+.who1{
+  font-size: 18px;
+  font-weight: 300;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: black;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+.who2{
+  width: 40vw;
+  font-size: 40px;
+  font-weight: 900;
+  font-family: sans-serif;
+  color: black;
+  padding-top: 12px;
+  padding-left: 30px;
+}
+.who-p{
+  width: 40vw;
+  font-size: 18px;
+  font-weight: 300;
+  font-family: sans-serif;
+  color: black;
+  padding-top: 10px;
+  padding-left: 30px;
+}
+.flex{
+  display: flex;
+  gap: 60%;
+}
+.o1{
+  font-size: 18px;
+  font-weight: 300;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: black;
+  padding-top: 27px;
+  padding-left: 10%;
+}
+.where{
+  font-size: 18px;
+  font-weight: 300;
+  color: black;
+  padding-top: 40px;
+  padding-left: 30px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.o2{
+  font-size: 18px;
+  font-weight: 300;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: black;
+  padding-top: 40px;
+}
+.o3{
+  font-size: 18px;
+  font-weight: 300;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: black;
+  padding-top: 40px;
+  padding-left: 7%;
+}
+.Read{
+  width: 15vw;
+  height: 8vh;
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  font-family: sans-serif;
+  font-weight: 500;
+  text-align: center;
+  border: none;
+  border-radius: 30px;
+  margin-left: 30px;
+  margin-top: 14px;
+}
+.Read:hover{
+  background-color:transparent;
+  border: 1px solid black;
+  color: black;
+  font-weight: 400;
+}
+.all-job{
+  width: 100%;
+  height: 160vh;
+  background-color: black;
+}
+.featured{
+  font-size: 43px;
+  font-weight: 900;
+  font-family: sans-serif;
+  color: white;
+  padding-top: 20vh;
+  text-align: center;
+}
+.listed-jobs{
+  display: flex;
+  gap: 10px;
+  padding-top: 40px;
+}
+.job1{
+  width: 51vw;
+  height: 100vh;
+  background-color: white;
+  border-radius: 20px;
+  margin-left: 5px;
+}
+.job2{
+  width: 11vw;
+  height: 100vh;
+  background-color: red;
+  border-radius: 20px;
+}
+.job2 img{
+  width: 11vw;
+  height: 100vh;
+  border-radius: 20px;
+}
+.job3{
+  width: 11vw;
+  height: 100vh;
+  background-color: red;
+  border-radius: 20px;
+}
+.job3 img{
+  width: 11vw;
+  height: 100vh;
+  border-radius: 20px;
+}
+.job4{
+  width: 11vw;
+  height: 100vh;
+  background-color: red;
+  border-radius: 20px;
+}
+.job4 img{
+  width: 11vw;
+  height: 100vh;
+  border-radius: 20px;
+}
+.job5{
+  width: 11vw;
+  height: 100vh;
+  background-color: red;
+  border-radius: 20px;
+}
+.job5 img{
+  width: 11vw;
+  height: 100vh;
+  border-radius: 20px;
+}
+.Engineering1{
+  font-size: 18px;
+  font-weight: 400;
+  font-family: sans-serif;
+  color: black;
+  padding-top: 40px;
+  padding-left: 30px;
+}
+.Engineering2{
+  font-size: 40px;
+  font-weight: 900;
+  font-family: sans-serif;
+  color: black;
+  padding-top: 40px;
+  padding-left: 30px;
+}
+.apply{
+  width: 13vw;
+  height: 8vh;
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 500;
+  text-align: center;
+  border: none;
+  border-radius: 30px;
+  margin-left: 30px;
+  margin-top: 280px;
+}
+.apply:hover{
+  background-color:transparent;
+  border: 1px solid black;
+  color: black;
+  font-weight: 400;
+}
+.all-con{
+  width: 100%;
+  height: 37vh;
+  background-color: black;
+}
+.Con{
+  width: 100%;
+  height: 20vh;
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding-top: 40px;
+}
+.con1{
+  font-size: 40px;
+  font-weight: 900;
+  font-family: sans-serif;
+  color: white;
+}
+.con2{
+  font-size: 1rem;
+  font-size: 23px;
+  font-weight: -300;
+  font-family: sans-serif;
+  color: white;
+  padding-top: 20px;
+  padding-left: 25%;
+  padding-right: 25%;
+  padding-bottom: 50vh;
+}
+.marquee-container {
+  width: 100%;
+      /* Hides the cards that move outside the box */
+  background: black;
+  padding: 20px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content; /* Ensures the track is as wide as all cards combined */
+  animation: scroll 10s linear infinite;
+}
+
+.card1{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card1:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card3{
+  width: 50vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card3:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card5{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card5:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card7{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card7:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card2, .card4, .card6, .card8 {
+  width: 20vw;
+  height: 27vh;
+  margin: 5px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card2 img, .card4 img, .card6 img, .card8 img{
+  width: 20vw;
+  height: 27vh;
+  border-radius: 20px;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+} 
+.marquee-container2{
+  width: 100%;
+  overflow: hidden; /* Hides the cards that move outside the box */
+  background: black;
+  padding: 20px 0;
+}
+
+.marquee-track2{
+  display: flex;
+  width: max-content; /* Ensures the track is as wide as all cards combined */
+  animation: scroll 10s linear infinite;
+}
+
+.card1{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card1:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card3{
+  width: 50vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card3:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card5{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card5:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card7{
+  width: 36vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card7:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card2, .card4, .card6, .card8   {
+  width: 20vw;
+  height: 27vh;
+  margin: 5px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card2 img, .card4 img, .card6 img, .card8   img{
+  width: 20vw;
+  height: 27vh;
+  border-radius: 20px;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+} 
+.marquee-container {
+  width: 100%;
+  overflow: hidden; /* Hides the cards that move outside the box */
+  background: black;
+  padding: 20px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content; /* Ensures the track is as wide as all cards combined */
+  animation: scroll 10s linear infinite;
+}
+
+.card1{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card1:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card3{
+  width: 50vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card3:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card5{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card5:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card7{
+  width: 35vw;
+  height: 27vh;
+  margin: 5px;
+  font-size: xx-large;
+  color: black;
+  font-weight: 900;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 6rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card7:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.card2, .card4, .card6, .card8 {
+  width: 20vw;
+  height: 27vh;
+  margin: 5px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card2 img, .card4 img, .card6 img, .card8 img{
+  width: 20vw;
+  height: 27vh;
+  border-radius: 20px;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+} 
+.Fresh{
+  font-size: 43px;
+  font-weight: 900;
+  font-family: sans-serif;
+  color: white;
+  padding-top: 20vh;
+  text-align: center;
+}
+.all-mixed{
+  width: 100%;
+  height: 130vh;
+  background-color: black;
+  justify-content: center;
+  justify-self: center;
+}
+.mixeds{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.mixed1{
+  width: 48vw;
+  height: 80vh;
+  background-color: rgb(255,255,255);
+  border-radius: 20px;
+  display: inline-block;
+  margin-left: 5px;
+  font-size: 38px;
+  font-weight: 800;
+  color: rgb(25,20,20);
+  padding-left: 30px;
+  padding-top: 35px;
+  padding-right: 15px;
+  font-family: sans-serif;
+}
+.listen{
+  font-size: 16px;
+  font-family: sans-serif;
+  font-weight: 300;
+  color: black;
+}
+.mixed2, .mixed3, .mixed4{
+  width: 16vw;
+  height: 80vh;
+  background-color: rgb(200,125,255);
+  border-radius: 20px;
+  display: inline-block;
+}
+.mixed2:hover, .mixed3:hover, .mixed4:hover{
+  background-color: green;
+  transition-duration: 200ms;
+}
+.all-Quick{
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  justify-content: center;
+  justify-self: center;
+}
+.Quick{
+  font-size: 45px;
+  font-weight: 900;
+  font-family: sans-serif;
+  color: white;
+  padding-top: 20vh;
+  text-align: center;
+}
+.Quick1{
+  width: 60vw;
+  height: 18vh;
+  background-color: rgb(26,26,26);
+  border-radius: 50px;
+  margin-left: 250px;
+  margin-top: 40px;
+  display: flex;
+  gap: 200px;
+}
+.Quick1:hover{
+  background-color: rgb(137,188,248);
+  transition-duration: 200ms;
+  color: black;
+}
+.Quick1-1{
+  font-size: 23px;
+  font-family: sans-serif;
+  font-weight: 300;
+  color: white;
+  padding-top: 40px;
+  padding-left: 35px;
+}
+.Quick1-2{
+  width: 5vw;
+  height: 10vh;
+  background-color: rgb(137,188,248);
+  margin-top: 20px;
+  margin-left: 70px;
+  border-radius: 35px;
+  border: none;
+}
+.Quick1-2 i{
+  color: black;
+  font-size: 25px;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.Quick1-2 i:hover{
+  color: white;
+  font-size: 25px;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.Quick1-2:hover{
+  background-color: rgb(26,26,26);
+}
+.Quick2{
+  width: 60vw;
+  height: 18vh;
+  background-color: rgb(26,26,26);
+  border-radius: 50px;
+  margin-left: 250px;
+  margin-top: 10px;
+  display: flex;
+  gap: 200px;
+}
+.Quick2:hover{
+  background-color: rgb(137,188,248);
+  transition-duration: 200ms;
+  color: black;
+}
+.Quick2-1{
+  font-size: 23px;
+  font-family: sans-serif;
+  font-weight: 300;
+  color: white;
+  padding-top: 40px;
+  padding-left: 40px;
+}
+.Quick2-2{
+  width: 5vw;
+  height: 10vh;
+  background-color: rgb(137,188,248);
+  margin-top: 20px;
+  margin-left: 10px;
+  border-radius: 35px;
+  border: none;
+}
+.Quick2-2 i{
+  color: black;
+  font-size: 25px;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.Quick2-2 i:hover{
+  color: white;
+  font-size: 25px;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.Quick2-2:hover{
+  background-color: rgb(26,26,26);
+}
+.Quick3{
+  width: 60vw;
+  height: 18vh;
+  background-color: rgb(26,26,26);
+  border-radius: 50px;
+  margin-left: 250px;
+  margin-top: 10px;
+  display: flex;
+  gap: 390px;
+}
+.Quick3:hover{
+  background-color: rgb(137,188,248);
+  transition-duration: 200ms;
+  color: black;
+}
+.Quick3-1{
+  font-size: 23px;
+  font-family: sans-serif;
+  font-weight: 300;
+  color: white;
+  padding-top: 40px;
+  padding-left: 40px;
+}
+.Quick3-2{
+  width: 5vw;
+  height: 10vh;
+  background-color: rgb(137,188,248);
+  margin-top: 20px;
+  margin-left: 10px;
+  border-radius: 35px;
+  border: none;
+}
+.Quick3-2:hover{
+  background-color: rgb(26,26,26);
+}
+.Quick3-2 i{
+  color: black;
+  font-size: 25px;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.Quick3-2 i:hover{
+  color: white;
+  font-size: 25px;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.all-good{
+  width: 100%;
+  height: 70vh;
+  background-color: black;
+  justify-content: center;
+  justify-self: center;
+  display: flex;
+  gap: 10px;
+}
+.good1{
+  width: 35vw;
+  height: 65vh;
+  background-color: rgb(137,188,248);
+  border-radius: 50%;
+  margin-left: 5px;
+  margin-top: 23vh;
+}
+.goodh1{
+  font-size: 60px;
+  font-family: sans-serif;
+  font-weight: 900;
+  color: black;
+  text-align: center;
+  padding-top: 16vh;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.good2{
+  width: 35vw;
+  height: 37vh;
+  background-color: rgb(137,188,248);
+  border-radius: 10px;
+  margin-top: 48vh;
+  font-size: 23px;
+  font-family: SpotifyMixVariable (woff2)
+Helvetica
+Arial
+sans-serif;
+  padding-top: 33px;
+  padding-left: 25px;
+  font-weight: 300;
+  padding-right: 10px;
+  color: black;
+}
+.good3{
+  width: 35vw;
+  height: 40vh;
+  gap: 10px;
+}
+.good31{
+  width: 35vw;
+  height: 19vh;
+  background-color: white;
+  border-radius: 50px;
+  margin-top: 48vh;
+  display: flex;
+  justify-content: space-between;
+}
+.good32{
+  width: 35vw;
+  height: 19vh;
+  background-color: white;
+  border-radius: 50px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.how1{
+  font-size: 27px;
+  font-family: SpotifyMixVariable (woff2)
+Helvetica
+Arial
+sans-serif;
+  font-weight: 750;
+  color: black;
+  padding-left: 20px;
+  padding-top: 28px;
+}
+.how2{
+  font-size: 27px;
+  font-family: SpotifyMixVariable (woff2)
+Helvetica
+Arial
+sans-serif;
+  font-weight: 750;
+  color: black;
+  padding-left: 20px;
+  padding-top: 28px;
+}
+.how-i{
+  width: 6vw;
+  height: 12vh;
+  background-color: black;
+  border-radius: 50%;
+  margin-left: 50px;
+  margin-top: 20px;
+  margin-right: 15px;
+}
+.how-i i{
+  color: white;
+  font-size: 30px;
+  margin-top: 18px;
+  margin-left: 15px;
+}
+footer{
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  gap: 8px;
+  padding-top: 20vh;
+}
+.footer1{
+  width: 24vw;
+  height: 60vh;
+  background-color: rgb(26,26,26);
+  border-radius: 10px;
+  margin-left: 5px;
+  color: white;
+}
+.footer1:hover{
+  background-color: white;
+  transition-duration: 100ms;
+  color: black;
+}
+.footer2{
+  width: 24vw;
+  height: 60vh;
+  background-color: rgb(26,26,26);
+  border-radius: 10px;
+  color: white;
+}
+.footer2:hover{
+  background-color: white;
+  transition-duration: 100ms;
+  color: black;
+}
+.footer3{
+  width: 24vw;
+  height: 60vh;
+  background-color: rgb(26,26,26);
+  border-radius: 10px;
+  color: white;
+}
+.footer3:hover{
+  background-color: white;
+  transition-duration: 100ms;
+  color: black;
+}
+.footer4{
+  width: 24vw;
+  height: 60vh;
+  background-color: rgb(26,26,26);
+  border-radius: 10px;
+  color: white;
+}
+.footer4:hover{
+  background-color: white;
+  transition-duration: 100ms;
+  color: black;
+}
+.h5{
+  font-size: 20px;
+  font-family: sans-serif;
+  font-weight: 400;
+  color: white;
+  text-align: start;
+  padding-top: 30px;
+  padding-left: 30px;
+  padding-bottom: 90px;
+  padding-right: 60px;
+}
+.h6{
+  font-size: 16px;
+  font-family: sans-serif;
+  font-weight: 300;
+  color: white;
+  text-align: start;
+  padding-left: 30px;
+}
+.h6 i{
+  display: none;
+}
+.h6 i:hover{
+  color: black;
+  transition-duration: 100ms;
+}
